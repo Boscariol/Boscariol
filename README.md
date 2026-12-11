@@ -22,9 +22,16 @@ I build AI agents for international trade at HKTC, across Brazil, Hong Kong and 
 
 I work with a team of AIs: Claude coordinates, GPT and other models write and review, and nobody reviews their own work. Approval, security and publishing stay with a person.
 
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/m/globo.webp" />
+    <img src="assets/globo.webp" width="100%" alt="Animated 3D globe built with Three.js: the routes between Brazil, Hong Kong and China drawn as arcs, with data pulses running along them and an agent glowing at each point. One workflow in Portuguese, English and Chinese." />
+  </picture>
+</p>
+
 <picture>
   <source media="(max-width: 600px)" srcset="assets/m/console-en.svg" />
-  <img src="assets/console-en.svg" width="100%" alt="Example run. $ agent run cost-estimate. Skill loaded: published version. Rules applied: official sources, cited. One item unclear: flagged for human review. Ready for review: a person decides." />
+  <img src="assets/console-en.svg" width="100%" alt="Example run, illustrative, with no real data. $ agent run cost-estimate. The agent thinks and plans: load the skill, check sources, compute, flag doubts. Trace with illustrative timings: agent.run 4.0s; skills.load 0.3s, published version; sources.lookup 1.2s, official sources, cited; estimate.compute 2.2s, rules applied; review.flag 0.3s, one rule unclear, sent to shadow. Ready for review: a person decides." />
 </picture>
 
 <details>
@@ -39,7 +46,7 @@ Trabalho com um time de IAs: o Claude coordena, o GPT e outros modelos escrevem 
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/m/console-pt.svg" />
-  <img src="assets/console-pt.svg" width="100%" alt="Execução de exemplo. $ agent run cost-estimate. Skill carregada: versão publicada. Regras aplicadas: fontes oficiais, citadas. Um item sem certeza: vai para conferência humana. Pronto para revisar: uma pessoa decide." />
+  <img src="assets/console-pt.svg" width="100%" alt="Execução de exemplo, ilustrativa, sem dado real. $ agent run cost-estimate. O agente pensa e planeja: skill, fontes, cálculo e dúvidas sinalizadas. Trace com tempos ilustrativos: agent.run 4.0s; skills.load 0.3s, versão publicada; sources.lookup 1.2s, fontes oficiais, citadas; estimate.compute 2.2s, regras aplicadas; review.flag 0.3s, uma regra duvidosa, vai para a sombra. Pronto para revisar: uma pessoa decide." />
 </picture>
 
 ### O que já construí
@@ -47,6 +54,15 @@ Trabalho com um time de IAs: o Claude coordena, o GPT e outros modelos escrevem 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/m/cards-pt.svg" />
   <img src="assets/cards-pt.svg" width="100%" alt="Central de Agentes: onde ficam as skills de cada agente, procedimentos escritos e versionados; uma versão nova só vale depois de teste cego, revisão independente e uma aprovação humana. Midas: lê a demanda de importação, aplica as regras fiscais oficiais e prepara a Estimativa de Custo; o Comercial revisa e envia. Mercúrio + Lívia: uma central para cada pessoa do Comercial, dentro do CRM, com a Lívia, assistente de IA, um agente de WhatsApp e atas de reunião; a Lívia só vê o que a pessoa vê. FluxoComex: um sistema único de processos de importação para as equipes do Brasil, de Hong Kong e da China, em português, inglês ou chinês. Agentes por setor: respondem só com os documentos oficiais da qualidade, citando o documento e a revisão; se a resposta não está lá, avisam. Evals em ciclo fechado, em andamento: os agentes são medidos contra baterias de teste; o que falha vira a próxima melhoria, com aprovação de uma pessoa." />
+</picture>
+
+### O caminho de uma estimativa
+
+Um pedido chega. O agente lê as skills publicadas e as fontes oficiais, chama as ferramentas e prepara a estimativa. A regra de que ele não tem certeza não sai: fica na sombra até uma pessoa decidir, e a versão aprovada passa a valer em todos os sistemas.
+
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/m/flow-pt.svg" />
+  <img src="assets/flow-pt.svg" width="100%" alt="Diagrama de arquitetura, animado: um pedido chega; o agente lê as skills publicadas e as fontes oficiais, chama as ferramentas (consultar, calcular, redigir) e prepara a estimativa para revisão. A regra duvidosa espera na sombra. Uma pessoa revisa e decide, e a versão aprovada vale em todos os sistemas e volta para as skills." />
 </picture>
 
 ### Como uma skill entra em produção
@@ -85,6 +101,15 @@ Conto como isso é construído na série **IA no processo real**, no meu [Linked
   <img src="assets/cards-en.svg" width="100%" alt="Agent Hub: where every agent's skills live, written and versioned procedures; a new version only goes live after a blind test, an independent review and one human approval. Midas: reads an import request, applies the official tax rules and prepares the cost estimate; the sales team reviews it and sends it. Mercúrio + Lívia: a workspace for each salesperson inside the CRM, with Lívia, an AI assistant, a WhatsApp agent and meeting notes; Lívia sees only what its user can see. FluxoComex: one import-process system shared by the teams in Brazil, Hong Kong and China, in Portuguese, English or Chinese. Department agents: they answer only from the official quality documents, citing the document and its revision; if the answer isn't there, they say so. Closed-loop evals, in progress: agents are measured against test sets; what fails becomes the next improvement, approved by a person." />
 </picture>
 
+## How an estimate flows
+
+A request comes in. The agent reads the published skills and the official sources, calls its tools and prepares the estimate. A rule it is not sure about never goes out: it waits in shadow until a person decides, and the approved version goes live in every system.
+
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/m/flow-en.svg" />
+  <img src="assets/flow-en.svg" width="100%" alt="Architecture diagram, animated: a request arrives; the agent reads the published skills and the official sources, calls its tools (look up, compute, write) and prepares the estimate for review. An unclear rule waits in shadow. A person reviews and decides, and the approved version goes live in every system and back into the skills." />
+</picture>
+
 ## How a skill goes live
 
 Every agent follows **skills**: written, versioned procedures. No version counts until it has passed the whole pipeline.
@@ -106,6 +131,14 @@ Every agent follows **skills**: written, versioned procedures. No version counts
 <picture>
   <source media="(max-width: 600px)" srcset="assets/m/stack-en.svg" />
   <img src="assets/stack-en.svg" width="100%" alt="Stack by layer. Interface: TypeScript, React, Next.js, Vite, Tailwind CSS, Three.js, i18next. Backend: Supabase, PostgreSQL, Row Level Security, Edge Functions on Deno, Node.js. AI: Claude via the Anthropic API, OpenAI API. Quality: Vitest, Playwright, PGlite. Delivery: GitHub Actions, Vercel." />
+</picture>
+
+## Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Boscariol/Boscariol/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Boscariol/Boscariol/output/snake-light.svg" />
+  <img src="https://raw.githubusercontent.com/Boscariol/Boscariol/output/snake-dark.svg" width="100%" alt="A snake eating my GitHub contribution graph. Generated every day by a GitHub Actions workflow in this repository." />
 </picture>
 
 ## Let's talk
