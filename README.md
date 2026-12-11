@@ -88,6 +88,15 @@ Todo agente segue **skills**: procedimentos escritos e versionados. Nenhuma vers
   <img src="assets/stack-pt.svg" width="100%" alt="Tecnologias por camada. Interface: TypeScript, React, Next.js, Vite, Tailwind CSS, Three.js, i18next. Backend: Supabase, PostgreSQL, Row Level Security, Edge Functions em Deno, Node.js. IA: Claude pela API da Anthropic, API da OpenAI. Qualidade: Vitest, Playwright, PGlite. Entrega: GitHub Actions, Vercel." />
 </picture>
 
+### Certificados
+
+102 certificados, todos visíveis no [meu site](https://luigiboscariol.vercel.app).
+
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/m/certs-pt.svg" />
+  <img src="assets/certs-pt.svg" width="100%" alt="102 certificados por área. Formação: Sistemas de Informação (FMU), Inglês Internacional (Fisk). Anthropic (11): Claude Code in Action, Claude Code 101, Claude with the Anthropic API, MCP introdução e tópicos avançados, Claude Platform 101, Claude 101, Claude Cowork, AI Fluency (3). IA aplicada (10): n8n, Lovable, OpenClaw, Firecrawl, SQL com IA, Veo 3, estratégia de IA, segurança em vibe coding e mais 2. Front-end (63): ReactJS 21, JavaScript 15, CSS 15, HTML 12. Fundamentos (2): Java e Algoritmos, 40 h cada. Corporativo (13): ISO 9001, pré-auditoria ISO 28000, segurança da informação, mapeamento de processos, desvios de qualidade e mais 8. Comex (1): ComexTech Forum 2026, da LogComex." />
+</picture>
+
 ### Vamos conversar
 
 Conto como isso é construído na série **IA no processo real**, no meu [LinkedIn](https://www.linkedin.com/in/luigiboscariol/). Mais sobre mim em [luigiboscariol.vercel.app](https://luigiboscariol.vercel.app).
@@ -131,6 +140,15 @@ Every agent follows **skills**: written, versioned procedures. No version counts
 <picture>
   <source media="(max-width: 600px)" srcset="assets/m/stack-en.svg" />
   <img src="assets/stack-en.svg" width="100%" alt="Stack by layer. Interface: TypeScript, React, Next.js, Vite, Tailwind CSS, Three.js, i18next. Backend: Supabase, PostgreSQL, Row Level Security, Edge Functions on Deno, Node.js. AI: Claude via the Anthropic API, OpenAI API. Quality: Vitest, Playwright, PGlite. Delivery: GitHub Actions, Vercel." />
+</picture>
+
+## Certifications
+
+102 certificates, all viewable on [my website](https://luigiboscariol.vercel.app).
+
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/m/certs-en.svg" />
+  <img src="assets/certs-en.svg" width="100%" alt="102 certificates by area. Degree: B.Sc. Information Systems (FMU), International English (Fisk). Anthropic (11): Claude Code in Action, Claude Code 101, Claude with the Anthropic API, MCP intro and advanced topics, Claude Platform 101, Claude 101, Claude Cowork, AI Fluency (3). Applied AI (10): n8n, Lovable, OpenClaw, Firecrawl, SQL with AI, Veo 3, AI strategy, vibe-coding security and 2 more. Front-end (63): ReactJS 21, JavaScript 15, CSS 15, HTML 12. Foundations (2): Java and Algorithms, 40 h each. Corporate (13): ISO 9001, ISO 28000 pre-audit, information security, process mapping, quality deviations and 8 more. Trade (1): ComexTech Forum 2026 by LogComex." />
 </picture>
 
 ## Contributions
